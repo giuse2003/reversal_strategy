@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "timestamp": "2026-11-29T12:37:54.307534+00:00",
+  "timestamp": "2026-11-29T20:55:07.492623+00:00",
   "data": [
     {
       "symbol": "EUR-USD",
       "price": 1.09385,
       "rsi_15m": 43.7,
-      "rsi_1h": 30.84,
+      "rsi_1h": 30.83,
       "sma_100": 1.13624,
       "sma_atr_10": 0.0072,
       "distance": 0.04239,
@@ -65,11 +65,11 @@
     {
       "symbol": "USD-CAD",
       "price": 1.4248,
-      "rsi_15m": 52.52,
-      "rsi_1h": 54.74,
-      "sma_100": 1.40544,
+      "rsi_15m": 52.67,
+      "rsi_1h": 54.72,
+      "sma_100": 1.40543,
       "sma_atr_10": 0.00714,
-      "distance": -0.01936,
+      "distance": -0.01937,
       "threshold": 0.01071,
       "near_threshold_1": 33.33,
       "near_threshold_2": 38.89,
