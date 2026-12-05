@@ -1,27 +1,7 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-05T09:06:59.617657+00:00",
+  "timestamp": "2026-12-05T17:56:25.741970+00:00",
   "data": [
-    {
-      "symbol": "EUR-USD",
-      "price": 1.08295,
-      "rsi_15m": 46.86,
-      "rsi_1h": 52.78,
-      "sma_100": 1.13344,
-      "sma_atr_10": 0.0071,
-      "distance": 0.05049,
-      "threshold": 0.01065,
-      "near_threshold_1": 33.33,
-      "near_threshold_2": 38.89,
-      "near_threshold_3": 0.00958,
-      "condition_1_met": false,
-      "condition_2_met": false,
-      "condition_3_met": true,
-      "is_buy": false,
-      "is_near_buy": false,
-      "last_buy_time": null,
-      "last_near_buy_time": null
-    },
     {
       "symbol": "GBP-USD",
       "price": 1.29884,
