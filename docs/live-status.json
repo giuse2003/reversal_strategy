@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "timestamp": "2026-12-06T07:11:28.899292+00:00",
+  "timestamp": "2026-12-06T16:25:12.473543+00:00",
   "data": [
     {
       "symbol": "EUR-USD",
@@ -67,9 +67,9 @@
       "price": 1.4234,
       "rsi_15m": 60.03,
       "rsi_1h": 46.89,
-      "sma_100": 1.40645,
-      "sma_atr_10": 0.00707,
-      "distance": -0.01695,
+      "sma_100": 1.40644,
+      "sma_atr_10": 0.00708,
+      "distance": -0.01696,
       "threshold": 0.01061,
       "near_threshold_1": 33.33,
       "near_threshold_2": 38.89,
